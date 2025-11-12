@@ -1,0 +1,20 @@
+TITLE 
+SOLUTION 1
+units umol/L
+temp 10
+Si   1 SiO2(a)
+
+
+REACTION_TEMPERATURE 1
+10 11 in 6 steps
+
+EQUILIBRIUM_PHASES
+SiO2(a)  0  10
+
+USER_GRAPH
+-plot_concentration_vs T
+
+#SOLUTION 2
+#units umol/L
+#Temp 10.01
+#Si  1 SiO2(a)
